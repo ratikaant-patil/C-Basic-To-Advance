@@ -26,7 +26,36 @@ int main(){
         cout << var << endl;
     }
 
-    cout << vector_2.size();
+    vector<int> vector_for_function = {1,2,3,4};
+    // # Vector Functions
+    // 1] Size() :- which give size of an vector
+    cout << "Size of vector is " << vector_for_function.size() << endl ;
+
+    // 2] push_back() :- add new element at end of vector
+    vector_for_function.push_back(50);
+    cout << "After adding new value in vector = " << endl;
+    for(int var : vector_for_function){
+        cout << var << endl;
+        }
+    
+    // 3] pop_back() :- it will remove last element of vector
+    vector_for_function.pop_back();
+    cout << "Value after using pop_back() function " << endl;
+    for(int var : vector_for_function){
+        cout << var << endl;
+    }
+
+    // 4] front() :- it prints first element of vector
+    cout << "Value after using front() function " << endl;
+    cout << vector_for_function.front()<<endl;
+
+    // 5] back() :- it prints last element of vector
+    cout << "Value after using back() function " << endl;
+    cout << vector_for_function.back()<<endl;
+
+    // 6] at() :- it prints given index element of vector
+    cout << "Value after using at() function " << endl;
+    cout << vector_for_function.at(2)<<endl;
 
 
     return 0;
