@@ -8,4 +8,6 @@ int main(){
     return 0;
 }
 
+// INT_MAX :- it gives us maximum value of integer
+// INT_MIN ;- it gives us minimun value of integer
 

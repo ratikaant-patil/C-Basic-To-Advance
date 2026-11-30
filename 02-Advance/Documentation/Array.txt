@@ -38,3 +38,6 @@
 
 
 # Linear Search
+
+// Linear Search is the simplest searching algorithm. 
+// It checks every element of an array until targeted values meets.
