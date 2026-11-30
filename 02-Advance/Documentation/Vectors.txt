@@ -17,4 +17,36 @@ Syntax :-
     3] vector<data_type> variable_name(size,values_per_index);
     // int this size means how much size vector we need 
     // & values_per_index means what value we need like 0 or a or anything that automatically assign to that all indexes the size we created
+
+
+// Vectors have special type of loop we call it for-each loop
+Syntax :-
+    for(int i : vector_variable_name){
+        cout << i << endl;
+        // in this i is not an index 
+        // i is an value it self
+        // whenever we use i then we will get direct value
+        // and i data type is same as vector datatype
+    }
+
+
+// vector functions
+   vector have inbuilt function to modify its values .
+
+   1] size() :- to check vector size
+
+   2] push_back() :- it pushes a new value at last of vector
+      Syntax :- vector_variable_name.push_back(value)
+
+   3] pop_back() :- it deletes last value of an vector
+      Syntax :- vector_variable_name.pop_back()
+
+   4] front() :- it prints front value of vector
+      Syntax :- vector_variable_name.front();
+
+   5] back() :- it print last value of an vector
+      Syntax :- vector_variable_name.back()
     
+   6] at() :- it prints value of given index
+      Syntax :- vector_variable_name.at(index)
+
