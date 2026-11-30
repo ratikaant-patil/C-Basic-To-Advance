@@ -11,3 +11,8 @@ int main(){
 // INT_MAX :- it gives us maximum value of integer
 // INT_MIN ;- it gives us minimun value of integer
 
+// STL ( Standard Template Library )
+// STL is basically a library or we can call it tool box
+// where many types of data-structures code implemented in it
+
+// if we #include <bits/c++.h> this will include all librarys of data-structure 

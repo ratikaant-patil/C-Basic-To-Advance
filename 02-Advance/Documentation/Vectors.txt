@@ -1,0 +1,15 @@
+# Vectors
+
+// Vectors is a data structure which is like an array 
+// Vectors are in dynamically in nature so they dont have fix size
+// But array have fix size that whyy whenever we dont have a fixed sized response we use Vectors
+
+// To Use vectors in program we need to include <vector> file which was basically found in our STL
+// #include <vector>
+
+Syntax :-
+    1] vector<data_type> variable_name;
+    // This is how we can declare a vector
+
+    2] vector<data_type> variable_name = {value_1,value_2};
+    // This is how we can declare a vector with values

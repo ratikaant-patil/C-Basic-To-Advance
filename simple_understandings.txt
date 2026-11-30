@@ -1,0 +1,11 @@
+1] Difference Between Array and Vectors ?
+    => The main difference in array and vectors is array is fixed size data-structure
+       Where Vectors are dynamically sized data-structure
+       Which means we can not increase our array size in run-time
+       But we can increase Vectors size in run-time
+
+2] What is segmentation fault ??
+    => segmentation fault error occurs when we are trying to access a index which is not present in that data-structure
+    for Example :-
+        vector<int> var = {1,2,3}
+        cout << var[3] << endl; // here we will get segmentation error because vector have only 2 index but we are trying to access 3.
