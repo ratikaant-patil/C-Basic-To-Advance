@@ -13,3 +13,8 @@ Syntax :-
 
     2] vector<data_type> variable_name = {value_1,value_2};
     // This is how we can declare a vector with values
+
+    3] vector<data_type> variable_name(size,values_per_index);
+    // int this size means how much size vector we need 
+    // & values_per_index means what value we need like 0 or a or anything that automatically assign to that all indexes the size we created
+    
