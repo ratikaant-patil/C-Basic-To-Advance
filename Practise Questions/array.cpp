@@ -86,6 +86,40 @@ void intersectionOfTwoArrays(){
 
 }
 
+
+void allPossibleSubaary(){
+    const int size=5;
+    int arr[size] = {1,2,3,4,5};
+    for(int start=0; start<size; start++){
+        for(int end=start; end<size; end++){
+            for(int i=start; i<=end; i++){
+                cout << arr[i];
+            }
+            cout << " ";
+        }
+        cout << endl;
+    }
+}
+
+
+// This method is called brute force
+int maximumSubArraySum(){
+    const int size = 7;
+    int arr[size] = {3, -4, 5, 4, -1, 7, -8};
+
+    int maxSum = INT_MIN;
+    for(int start=0 ; start < size ; start++){
+        int currentSum = 0;
+        for(int end=start ; end < size ; end++){
+            currentSum += arr[end];
+            maxSum = max(currentSum,maxSum); // This will check current sum and maxSum which is greather if currentSum is greather then it will place that int maxSum and if maxSum is greather then that get stored in maxSum
+        }
+    }
+    return maxSum;
+}
+
+
+
 int main(){
     // Q.1 Find Smalles in array
     const int size = 5;
@@ -119,5 +153,13 @@ int main(){
 
     // Q.5 Print intersection of 2 arrays .
     intersectionOfTwoArrays();
+
+    // Q.6 Print All possible subarrays
+    allPossibleSubaary();
+
+    // Q.7 Print maximum sub array sum
+    cout << "sum of max subarray is " << maximumSubArraySum();
+
+
     return 0;
 }
