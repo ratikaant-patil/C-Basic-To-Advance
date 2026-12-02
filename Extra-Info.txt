@@ -16,3 +16,8 @@ int main(){
 // where many types of data-structures code implemented in it
 
 // if we #include <bits/c++.h> this will include all librarys of data-structure 
+
+// If we are getting any error while using data-structures like vectors,stack,lists and getting error while compile
+// then while compile you should have to do one thing write ( g++ -std=c++11 ) this will tell compiler that we are using standard c++ 11 compiler
+
+

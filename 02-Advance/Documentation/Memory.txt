@@ -5,3 +5,21 @@
 
     b] Heap Memory
         => 1. Heap Memory is dynamically Allocated
+
+
+
+
+
+# Memory Allocation
+// Their are total two types of memory allocation 
+1] Static Allocation
+    => 1] Satic allocation happens in compile time
+        for Example :- int arr[5]; // this will get allocated in memory in compile time
+       2] This allocation will get stored in stack Memory
+
+
+2] Dynamic Allocation
+    => 1] Dyanmic allocation happens on run-time or when our program get executed
+        for example :- vector_variable_name.push_back(value) 
+        // This get executed in run-time so its memory is dynamically allocated 
+       2] This allocation will get stored in heap memory
