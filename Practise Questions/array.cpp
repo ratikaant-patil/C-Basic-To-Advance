@@ -138,6 +138,28 @@ vector<int> returnPairOfTargetSum(){
 }
 
 
+// Q.8 Return pair in sorted array with target sum with two pointers
+void returnPairOfTargetSumTwoPinter(){
+    vector<int> ans;
+    const int size = 4;
+    int arr[size] = {1,2,3,4};
+    int start = 0 , end= size-1;
+    int target = 7;
+    int currentSum = 0;
+    while(start < end){
+        currentSum = arr[start] + arr[end];
+        if(currentSum == target){
+            ans.push_back(start);
+            ans.push_back(end);
+            cout << endl;
+            cout << arr[start] << " , " << arr[end] << endl;
+            break;
+        }
+        if(currentSum > target){end -= 1;}
+        if(currentSum < target){start += 1;}
+    }
+}
+
 
 int main(){
     // Q.1 Find Smalles in array
@@ -185,6 +207,10 @@ int main(){
     for(int i=0 ; i<ans.size(); i++){
         cout << ans[i] << ",";
     } 
+
+    // Q.8 Return pair in sorted array with target sum with two pointers
+    returnPairOfTargetSumTwoPinter();
+    
 
 
     return 0;
