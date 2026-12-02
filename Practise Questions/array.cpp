@@ -1,4 +1,5 @@
 #include<iostream>
+#include<vector>
 using namespace std;
 
 int findSmallestArray(int arr[], int size){
@@ -119,6 +120,24 @@ int maximumSubArraySum(){
 }
 
 
+// Q.8 Return pair in sorted array with target sum
+vector<int> returnPairOfTargetSum(){
+    vector<int> pairSum;
+    int target = 9;
+    int arr[] = {2,7,11,15};
+    for(int i=0 ; i<sizeof(arr)/sizeof(int); i++){
+        for(int j=i+1 ; j<sizeof(arr)/sizeof(int); j++){
+            if(arr[i] + arr[j] == target){
+                pairSum.push_back(arr[i]);
+                pairSum.push_back(arr[j]);
+                return pairSum;
+            }
+        }
+    }
+    return pairSum;
+}
+
+
 
 int main(){
     // Q.1 Find Smalles in array
@@ -159,6 +178,13 @@ int main(){
 
     // Q.7 Print maximum sub array sum
     cout << "sum of max subarray is " << maximumSubArraySum();
+
+    // Q.8 Return pair in sorted array with target sum
+    vector<int> ans =  returnPairOfTargetSum();
+    cout << "the pair for target sum is = ";
+    for(int i=0 ; i<ans.size(); i++){
+        cout << ans[i] << ",";
+    } 
 
 
     return 0;
